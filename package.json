@@ -1,0 +1,34 @@
+{
+  "name": "zotero-sonicnotegeek",
+  "version": "1.0.0",
+  "description": "Zotero plugin for audio transcription and intelligent summarization — SonicNoteGeek",
+  "scripts": {
+    "start": "zotero-plugin serve",
+    "build": "zotero-plugin build",
+    "deploy": "zotero-plugin build && cp build/sonic-note-geek.xpi \"$HOME/Library/Application Support/Zotero/Profiles/e170vght.default/extensions/sonicnotegeek@zotero.org.xpi\" && echo '✅ 已部署到 Zotero，重启即可生效'",
+    "release": "zotero-plugin release",
+    "lint": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/user/zotero-sonicnotegeek.git"
+  },
+  "author": "",
+  "type": "module",
+  "license": "MIT",
+  "config": {
+    "addonName": "SonicNoteGeek",
+    "addonID": "sonicnotegeek@zotero.org",
+    "addonRef": "sonicnotegeek",
+    "addonInstance": "SonicNoteGeek",
+    "prefsPrefix": "extensions.zotero.sonicnotegeek"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "esbuild": "^0.24.0",
+    "typescript": "^5.4.0",
+    "zotero-plugin-scaffold": "^0.8.6",
+    "zotero-plugin-toolkit": "^5.1.4",
+    "zotero-types": "^4.1.2"
+  }
+}
