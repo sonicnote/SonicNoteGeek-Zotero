@@ -2,6 +2,14 @@
 
 Zotero 7 插件 — 音频转写与 AI 智能总结。在 Zotero 中直接对文献附带的录音文件进行语音识别、说话人分离、LLM 结构化总结，输出为子笔记。
 
+## 视频演示
+
+[B站视频教程](https://www.bilibili.com/video/BV1XmJ36BEYb/)
+
+## 文档
+
+官方使用文档：[https://ainote.easylinkin.com/#/resources/docs](https://ainote.easylinkin.com/#/resources/docs)
+
 ## 功能
 
 - **音频发现** — 自动扫描 Zotero 条目的文件附件 (MP3/WAV/M4A/FLAC/OGG) 及 Markdown 笔记中的 `audio_url` 字段
